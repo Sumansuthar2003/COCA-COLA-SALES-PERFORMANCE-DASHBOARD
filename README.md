@@ -41,4 +41,4 @@ This project is an interactive **Sales Performance Dashboard** built in **Micros
 
 ## 📷 Dashboard Preview
 
-<img width="1305" height="735" alt="Coca-Cola Sales Dashboard" src="https://github.com/user-attachments/assets/YOUR_IMAGE_LINK_HERE" />
+<img width="1311" height="737" alt="Screenshot 2026-07-26 145657" src="https://github.com/user-attachments/assets/2201b6f1-78fb-4411-ada2-c8cb510d0a31" />
